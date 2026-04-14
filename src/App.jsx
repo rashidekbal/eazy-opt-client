@@ -1,0 +1,36 @@
+import React from 'react';
+import Hero from './components/Hero';
+import Features from './components/Features';
+import Usage from './components/Usage';
+import ApiKeyForm from './components/ApiKeyForm';
+import './App.css';
+
+function App() {
+  return (
+    <>
+      <header className="container">
+        <nav className="navbar">
+          <div className="logo">
+            <span className="logo-icon">🔐</span>
+            EazyOTP
+          </div>
+        </nav>
+      </header>
+
+      <main className="main-content">
+        <Hero />
+        <Features />
+        <Usage />
+        <ApiKeyForm />
+      </main>
+
+      <footer className="footer">
+        <div className="container">
+          <p>&copy; {new Date().getFullYear()} EazyOTP SDK. Built by Rasid Ekbal.</p>
+        </div>
+      </footer>
+    </>
+  );
+}
+
+export default App;
