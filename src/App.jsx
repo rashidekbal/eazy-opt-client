@@ -2,7 +2,7 @@ import React from 'react';
 import Hero from './components/Hero';
 import Features from './components/Features';
 import Usage from './components/Usage';
-import ApiKeyForm from './components/ApiKeyForm';
+import GetApiKey from './components/GetApiKey';
 import './App.css';
 
 function App() {
@@ -21,7 +21,7 @@ function App() {
         <Hero />
         <Features />
         <Usage />
-        <ApiKeyForm />
+        <GetApiKey />
       </main>
 
       <footer className="footer">
