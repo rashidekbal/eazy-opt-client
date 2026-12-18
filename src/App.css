@@ -30,6 +30,50 @@
   font-size: 16px;
 }
 
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-links a {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.nav-links a:hover {
+  color: var(--text-primary);
+}
+
+.nav-links a.nav-cta {
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: var(--bg-surface-hover);
+  border: 1px solid var(--border-glass);
+  color: var(--text-primary);
+}
+
+.nav-links a.nav-cta:hover {
+  border-color: var(--accent-color);
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+
+  .nav-links {
+    gap: 16px;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 /* Animations */
 @keyframes fadeUp {
   from {

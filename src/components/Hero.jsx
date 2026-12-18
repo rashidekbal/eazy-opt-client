@@ -40,6 +40,7 @@ export default function Hero() {
             </button>
           </div>
           <a href="#request-key" className="btn btn-primary">Get API Key</a>
+          <a href="#sdk-guide" className="btn btn-secondary">SDK Guide</a>
         </div>
       </div>
     </section>

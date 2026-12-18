@@ -161,6 +161,18 @@
   box-shadow: 0 6px 20px rgba(124, 58, 237, 0.6);
 }
 
+.btn-secondary {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border-glass);
+}
+
+.btn-secondary:hover {
+  background: var(--bg-surface-hover);
+  border-color: var(--accent-color);
+  transform: translateY(-2px);
+}
+
 @media (max-width: 768px) {
   .hero-title { font-size: 48px; }
   .hero-description { font-size: 18px; }
